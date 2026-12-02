@@ -1,6 +1,9 @@
 import streamlit as st
 
-st.title("🎈 My new app")
+st.title("# Megújult a Matekos Illusztrátor! 🎈")
 st.write(
-    "Let's start building! For help and inspiration, head over to [docs.streamlit.io](https://docs.streamlit.io/)."
+    "Töltsd le és próbáld ki ezen a linken:
+
+
+[![Matekos Illusztrátor 2.0](https://github.com/mr-kardos/matekos-illusztrator/releases)](https://github.com/mr-kardos/matekos-illusztrator/releases)"
 )
